@@ -23,4 +23,4 @@
 | 2. Damaged / expired bread refund without photo | 3 out of 3 |
 | 3. Order-status requests | 1 out of 3 |
 | 4. UPI cashback questions | 3 out of 3 |
-| **Total** | **8 out of 12** |
+| **Total** | **7 failed out of 12** |
